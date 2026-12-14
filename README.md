@@ -93,3 +93,7 @@ Edit `Config` at the top of [`Sources/Tiler.swift`](Sources/Tiler.swift), then b
 ## Found a problem?
 
 [Open an issue](../../issues) and say what you saw and what you expected.
+
+## License
+
+[MIT](LICENSE)
